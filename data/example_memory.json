@@ -1,0 +1,60 @@
+{
+  "user_id": "demo_user",
+  "profile": {
+    "location": "Bangalore",
+    "living_situation": "lives alone",
+    "work_status": "employed",
+    "profession": "software engineer"
+  },
+  "spending": {
+    "food_delivery_platform": "Swiggy",
+    "orders_per_week": 3.5,
+    "avg_order_value": 350.0,
+    "weekly_spend_estimate": 1225.0,
+    "annual_spend_estimate": 63700.0,
+    "other_food_spending": null,
+    "confidence": 0.8
+  },
+  "psychology": {
+    "budget_conscious": true,
+    "overspending_anxiety": false,
+    "reward_skepticism": false,
+    "fee_sensitivity": true,
+    "credit_card_averse": false,
+    "savings_focused": true,
+    "convenience_prioritizer": true,
+    "primary_concern": "food delivery costs adding up"
+  },
+  "existing_cards": [
+    {
+      "name": "HDFC Regalia",
+      "satisfaction_level": "neutral",
+      "usage_frequency": "regular",
+      "pain_points": ["no specific food rewards"]
+    }
+  ],
+  "fit_signals": {
+    "high_swiggy_usage": true,
+    "fee_waiver_likely": true,
+    "net_positive_value": true,
+    "replaces_existing_need": false,
+    "matches_lifestyle": true
+  },
+  "implications": {
+    "weekly_cashback_estimate": 122.5,
+    "monthly_cashback_estimate": 530.425,
+    "annual_cashback_estimate": 6370.0,
+    "annual_net_gain": 6870.0,
+    "months_to_offset_fee": 0.94,
+    "exceeds_fee_waiver": true
+  },
+  "known_objections": [],
+  "meta": {
+    "sessions_completed": [1],
+    "last_session_date": "2026-01-13T10:30:00",
+    "conversion_stage": "discovery",
+    "engagement_level": "high"
+  },
+  "created_at": "2026-01-13T10:00:00",
+  "updated_at": "2026-01-13T10:30:00"
+}
